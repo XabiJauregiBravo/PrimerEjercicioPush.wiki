@@ -47,9 +47,18 @@ Con este comando podremos cambiar de rama en rama para trabajar en la que queram
 
 Con este comando podemos eliminar una rama que ya no vayamos a utilizar.
 
-* ## Git push "url github"
+* ## Git merge "nombreramaafusionar"
+
+Esto sirve para unir dos ramas cuando queramos fusionar un trabajo, 
+Git nos avisara si hay algún problemas y solo tendremos que decirle como queremos los cambios.
+
+* ## Git push "nombrerepositorio" "nombrerama"
 
 Este comando sirve para llevar tu repositorio remoto a github.
+
+* ## Git pull "url github"
+
+Con este comando git combina las ramas local con la remotas.
 
 * ## Git clone "url github"
 
@@ -64,3 +73,8 @@ _Git fetch_ sirve para descargar commits, documentos de tu repositorio remoto a 
 _Git log_ nos sirve para saber el estado de nuestro repositorio, si queremos un resumen más corto, deberemos usar _git log --oneline_.
 
 * ## Git .gitignore
+Con este comando le decimos a **github** que ignore los archivos que nosotros deseemos, los archivos que deseemos eliminar tendremos que añadirlos al _.gitignore_ después de crearlo.
+
+* ## git reset soft, mixed y hard
+
+...
